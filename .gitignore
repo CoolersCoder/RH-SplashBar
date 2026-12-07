@@ -1,0 +1,16 @@
+# ───────── macOS ─────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+*.swp
+
+# ───────── 构建产物（由 build.sh 生成，不入库）─────────
+build/
+*.app/
+.build/
+.swiftpm/
+DerivedData/
+
+# ───────── Claude Code 个人配置 ─────────
+.claude/settings.local.json
