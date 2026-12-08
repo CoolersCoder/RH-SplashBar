@@ -41,6 +41,7 @@ App **不直接拉起引擎进程**，只管理 LaunchAgent `com.ray.qwen4-splas
 | `Info.plist` | `LSUIElement=true`（无 Dock 图标） |
 | `scripts/start-splash.sh` | 启动脚本**参考副本**；真正运行的是配方目录里的 `start-uncensored.sh` |
 | `scripts/com.ray.qwen4-splash.plist` | LaunchAgent 模板（`__ROOT__` 占位） |
+| `docs/MODEL-SOURCES.md` | 当前模型 / 引擎 / 去审查方式 / 下载来源（换权重时同步更新） |
 
 ## 代码结构（SplashBar.swift）
 
